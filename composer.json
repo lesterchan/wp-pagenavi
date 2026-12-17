@@ -1,6 +1,6 @@
 {
 	"name": "lesterchan/wp-pagenavi",
-	"description": "Adds a more advanced paging navigation to your WordPress blog",
+	"description": "Adds a more advanced paging navigation interface to your WordPress blog.",
 	"type": "wordpress-plugin",
 	"homepage": "https://wordpress.org/plugins/wp-pagenavi/",
 	"license": "GPL-2.0-or-later",

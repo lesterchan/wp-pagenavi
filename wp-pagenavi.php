@@ -2,7 +2,7 @@
 /**
  * Plugin Name: WP-PageNavi
  * Plugin URI: https://lesterchan.net/portfolio/programming/php/
- * Description: Adds a more advanced paging navigation to your WordPress blog
+ * Description: Adds a more advanced paging navigation interface to your WordPress blog.
  * Version: 3.0.1
  * Requires at least: 6.8
  * Requires PHP: 8.2
