@@ -3,21 +3,11 @@
 	"core": null,
 	"plugins": [ "." ],
 	"phpVersion": "8.2",
+	"testsEnvironment": false,
 	"port": 8904,
-	"testsPort": 8905,
 	"config": {
 		"WP_DEBUG": true,
 		"WP_DEBUG_DISPLAY": true,
 		"SCRIPT_DEBUG": true
-	},
-	"env": {
-		"tests": {
-			"config": {
-				"WP_DEBUG": true
-			},
-			"mappings": {
-				"wp-content/mu-plugins": "./tests/e2e/mu-plugins"
-			}
-		}
 	}
 }
